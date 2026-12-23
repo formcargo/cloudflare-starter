@@ -16,6 +16,17 @@ Connecting GitHub for the first time takes you to a different Cloudflare page. C
 
 Cloudflare copies this repository to your GitHub or GitLab account, and every push publishes. The copy is public unless you tick **Create private Git repository**.
 
+**Pasted the wrong address?** The page says so above the form. Set `FORMCARGO_FORM` again in the Worker’s **Settings**, under **Variables and Secrets**, then reload.
+
+### Run it locally
+
+You need Node.js 22.19 or newer and [pnpm](https://pnpm.io/installation). Copy `.dev.vars.example` to `.dev.vars` and paste your form’s address in it, then:
+
+```sh
+pnpm install
+pnpm dev
+```
+
 ### On Cloudflare Pages
 
 The button makes a Worker, which is what Cloudflare suggests for new sites. For Pages, paste your address in `public/index.html` first, then pick one:
@@ -28,7 +39,7 @@ The button makes a Worker, which is what Cloudflare suggests for new sites. For 
 
 - **The address isn't a secret.** It can only receive submissions, never read them. `src/index.js` only writes it into the page.
 - **The script is optional.** It keeps visitors on your page. Without it, the spam check runs on a short "Sending…" page.
-- **Only your site can send.** In the form's Security tab, turn on Allowed websites and add your site's address. For Pages previews, also turn on all subdomains for `your-project.pages.dev`.
+- **Only your site can send.** In the form’s Security tab, turn on Allowed websites and add your site’s address, and your own domain if you connect one. For Pages previews, turn on All subdomains beside `your-project.pages.dev`. For Worker previews, turn it on beside `your-account.workers.dev`.
 - **More fields?** Add any input with a `name`. It shows up in your inbox under that name.
 
 MIT licensed.

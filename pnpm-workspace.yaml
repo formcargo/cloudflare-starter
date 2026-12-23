@@ -1,0 +1,5 @@
+# Lets pnpm finish installing Wrangler, Cloudflare's command line tool.
+allowBuilds:
+  esbuild: true
+  workerd: true
+  sharp: false

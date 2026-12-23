@@ -3,12 +3,17 @@
   "description": "A static site with a contact form that sends to FormCargo.",
   "private": true,
   "license": "MIT",
+  "type": "module",
+  "packageManager": "pnpm@11.25.0",
+  "engines": {
+    "node": ">=22.19.0"
+  },
   "scripts": {
     "dev": "wrangler dev",
     "deploy": "wrangler deploy"
   },
   "devDependencies": {
-    "wrangler": "^4.151.3"
+    "wrangler": "4.176.0"
   },
   "cloudflare": {
     "bindings": {

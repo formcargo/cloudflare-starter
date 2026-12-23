@@ -9,10 +9,12 @@ A static site with a contact form, for Cloudflare Workers or Pages. The form sen
 ## Make it yours
 
 1. [Create a free form](https://formcargo.com/login) and copy its address from the Setup tab.
-2. Press **Deploy to Cloudflare**. When it asks for `FORMCARGO_FORM`, paste the address.
+2. Press **Deploy to Cloudflare**, choose your Git account and paste the address in `FORMCARGO_FORM`.
 3. Open your new site and send the form once. The message shows up in your FormCargo inbox.
 
-Cloudflare copies this repository to your GitHub or GitLab account, and every push publishes. Skipped the address? Open `public/index.html` in your copy and paste it as the form's `action`.
+Connecting GitHub for the first time takes you to a different Cloudflare page. Come back here and press the button again to carry on.
+
+Cloudflare copies this repository to your GitHub or GitLab account, and every push publishes. The copy is public unless you tick **Create private Git repository**.
 
 ### On Cloudflare Pages
 

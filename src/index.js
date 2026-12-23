@@ -1,7 +1,7 @@
 // Puts the address you entered in Cloudflare (FORMCARGO_FORM) into your forms.
 // The browser sends each form straight to FormCargo; nothing passes through here.
 const PLACEHOLDER = "https://in.formcargo.com/YOUR_FORM_ID";
-const NOTICE = `<p class="setup-notice" role="alert"><strong>This form isn’t connected yet.</strong> In Cloudflare, open this Worker’s Settings and set <code>FORMCARGO_FORM</code> to your form’s address. It starts with <code>https://in.formcargo.com/</code> and is in the form’s Setup tab.</p>`;
+const NOTICE = `<p class="setup-notice" role="alert"><strong>This form isn’t connected yet.</strong> In Cloudflare, open this Worker’s Settings and, under Variables and Secrets, set <code>FORMCARGO_FORM</code> to your form’s address. It starts with <code>https://in.formcargo.com/</code> and is in the form’s Setup tab.</p>`;
 
 // Finds the address in what was pasted: on its own, without https://, or
 // inside the whole form code. Anything else gives null.

@@ -10,7 +10,7 @@ A static site with a contact form, for Cloudflare Workers or Pages. The form sen
 
 1. [Create a free form](https://formcargo.com/login) and copy its address from the Setup tab.
 2. Press **Deploy to Cloudflare**, choose your Git account and paste the address in `FORMCARGO_FORM`.
-3. Open your new site and send the form once. The message shows up in your FormCargo inbox.
+3. Open your new site and send the form once. The message shows up in Your Inbox in FormCargo.
 
 Connecting GitHub for the first time takes you to a different Cloudflare page. Come back here and press the button again to carry on.
 
@@ -40,6 +40,6 @@ The button makes a Worker, which is what Cloudflare suggests for new sites. For 
 - **The address isn't a secret.** It can only receive submissions, never read them. `src/index.js` only writes it into the page.
 - **The script is optional.** It keeps visitors on your page. Without it, the spam check runs on a short "Sending…" page.
 - **Only your site can send.** In the form’s Security tab, turn on Allowed websites and add your site’s address, and your own domain if you connect one. For Pages previews, turn on All subdomains beside `your-project.pages.dev`. For Worker previews, turn it on beside `your-account.workers.dev`.
-- **More fields?** Add any input with a `name`. It shows up in your inbox under that name.
+- **More fields?** Add any input with a `name`. It shows up in Your Inbox under that name.
 
 MIT licensed.

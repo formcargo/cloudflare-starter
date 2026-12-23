@@ -1,0 +1,20 @@
+{
+  "name": "contact-form",
+  "description": "A static site with a contact form that sends to FormCargo.",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4.151.3"
+  },
+  "cloudflare": {
+    "bindings": {
+      "FORMCARGO_FORM": {
+        "description": "Your form's address. [Create a free form](https://formcargo.com/login) and copy it from the Setup tab."
+      }
+    }
+  }
+}

@@ -1,0 +1,32 @@
+# Contact form for Cloudflare
+
+A static site with a contact form, for Cloudflare Workers or Pages. The form sends to [FormCargo](https://formcargo.com), which blocks spam and saves each submission in an inbox. Submissions go straight there from the browser, so there is no form handler or database to run.
+
+[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/formcargo/cloudflare-starter)
+
+**[See it live](https://formcargo-starter.pages.dev)**
+
+## Make it yours
+
+1. [Create a free form](https://formcargo.com/login) and copy its address from the Setup tab.
+2. Press **Deploy to Cloudflare**. When it asks for `FORMCARGO_FORM`, paste the address.
+3. Open your new site and send the form once. The message shows up in your FormCargo inbox.
+
+Cloudflare copies this repository to your GitHub or GitLab account, and every push publishes. Skipped the address? Open `public/index.html` in your copy and paste it as the form's `action`.
+
+### On Cloudflare Pages
+
+The button makes a Worker, which is what Cloudflare suggests for new sites. For Pages, paste your address in `public/index.html` first, then pick one:
+
+- **Drag and drop:** upload the `public` folder in Cloudflare.
+- **From Git:** press **Use this template**, then import your repository in Pages. Leave the build command empty and set the output directory to `public`.
+- **Command line:** `npx wrangler pages deploy public`
+
+## Good to know
+
+- **The address isn't a secret.** It can only receive submissions, never read them. `src/index.js` only writes it into the page.
+- **The script is optional.** It keeps visitors on your page. Without it, the spam check runs on a short "Sending…" page.
+- **Only your site can send.** In the form's Security tab, turn on Allowed websites and add your site's address. For Pages previews, also turn on all subdomains for `your-project.pages.dev`.
+- **More fields?** Add any input with a `name`. It shows up in your inbox under that name.
+
+MIT licensed.
